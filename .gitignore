@@ -17,9 +17,12 @@ venv/
 !.env.example
 
 # Local data
+# Local data
 data/raw/*
 data/processed/*
 data/curated/*
+data/quarantine/*
+data/quality_reports/*
 
 # Logs
 *.log
